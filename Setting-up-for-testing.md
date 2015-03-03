@@ -1,5 +1,5 @@
 1) Add `gem 'geocoder', :path => 'local/dir/path'` to Gemfile
-*Note that I also had to add `gem 'test-unit'` since it is required for >= ruby 2.1.0
+_Note that I also had to add `gem 'test-unit'` since it is required for >= ruby 2.1.0_
 2) run 
 ```
 bundle exec rake db:adaptor
